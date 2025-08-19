@@ -1,0 +1,1 @@
+// MCQ Card component tests

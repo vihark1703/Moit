@@ -1,0 +1,1 @@
+// Individual MCQ question card component

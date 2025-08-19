@@ -1,0 +1,1 @@
+// Component to display extracted content from PDFs

@@ -1,0 +1,1 @@
+// Analysis of weak areas component
